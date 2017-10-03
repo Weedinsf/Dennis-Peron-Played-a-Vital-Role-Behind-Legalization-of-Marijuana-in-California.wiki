@@ -1,4 +1,4 @@
-The given article is the story of Dennis Peron, who played a vital role behind the legalization of medical marijuana in California.
+_The given article is the story of Dennis Peron, who played a vital role behind the legalization of medical marijuana in California._
 
 If you or someone close to you is facing a serious health problem for a long time and tried each and every single treatment, but all in vain, then this post holds a solution for you. You should not miss out to read this post that talks about marijuana, which has become the go-to solution for every single health problem that has been declared incurable by the doctors. 
 
